@@ -1,0 +1,41 @@
+{
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.botoxblepharospasm.com/"
+      ],
+      "description": "Homepage template for botoxblepharospasm brand site",
+      "blocks": [
+        {
+          "name": "hero",
+          "instances": [
+            "section.body.clearfix"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero/Main Content",
+          "selector": "section.body.clearfix",
+          "style": null,
+          "blocks": [
+            "hero"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Important Safety Information",
+          "selector": "section.isi",
+          "style": null,
+          "blocks": [],
+          "defaultContent": [
+            "div.isitext"
+          ]
+        }
+      ]
+    }
+  ]
+}
