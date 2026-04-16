@@ -1,0 +1,19 @@
+@import '../hero.css';
+
+/* Brand-specific overrides for hero block — botoxblepharospasm */
+
+.hero h2,
+.hero h3,
+.hero h4,
+.hero h5,
+.hero h6,
+.hero p {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--background-color);
+}
+
+.hero.no-image * {
+  color: var(--text-color);
+}
